@@ -1,0 +1,46 @@
+################################################################################
+# Root ignores (frontend + backend)
+################################################################################
+
+# Dependencies
+**/node_modules/
+
+# Build output
+**/dist/
+**/dist-ssr/
+**/build/
+**/.next/
+**/out/
+
+# Env / secrets
+**/.env
+**/.env.*
+!.env.example
+
+# Logs
+**/logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.sw?
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Vite cache
+**/.vite/
+
+# Coverage
+coverage/
+
